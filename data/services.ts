@@ -358,7 +358,7 @@ export const services: Service[] = [
       {
         question: "Can spousal support be changed after it is set?",
         answer:
-          "It can often be varied where circumstances have materially changed, although the terms of the order or agreement matter. Some agreements limit the ability to change support, so professional advice is important.",
+          "Spousal support may be changed, suspended or terminated if circumstances change or other legal grounds for variation exist. The court will consider the terms of the existing order or agreement and the applicable legal requirements. Agreements may include provisions governing when support can change or end, and the ability to vary an agreement may be more limited than the ability to vary a court order.",
       },
     ],
   },
